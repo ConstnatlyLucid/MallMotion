@@ -1,0 +1,15 @@
+﻿.gradle/
+build/
+run/
+.idea/
+*.iml
+
+# Local backups and diagnostics
+backup-*/
+build-diagnostics/
+api-inspect/
+*.backup
+*.log
+mallmotion-*.txt
+
+# Local configuration

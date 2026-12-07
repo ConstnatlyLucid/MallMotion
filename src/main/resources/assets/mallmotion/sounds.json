@@ -1,0 +1,32 @@
+{
+  "door_open": {
+    "subtitle": "subtitles.mallmotion.door_open",
+    "sounds": [
+      "mallmotion:door_open"
+    ]
+  },
+  "door_close": {
+    "subtitle": "subtitles.mallmotion.door_close",
+    "sounds": [
+      "mallmotion:door_close"
+    ]
+  },
+  "door_latch": {
+    "subtitle": "subtitles.mallmotion.door_latch",
+    "sounds": [
+      "mallmotion:door_latch"
+    ]
+  },
+  "panel_beep": {
+    "subtitle": "subtitles.mallmotion.panel_beep",
+    "sounds": [
+      "mallmotion:panel_beep"
+    ]
+  },
+  "panel_denied": {
+    "subtitle": "subtitles.mallmotion.panel_denied",
+    "sounds": [
+      "mallmotion:panel_denied"
+    ]
+  }
+}

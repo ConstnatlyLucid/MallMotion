@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "PDP",
+    "PPP"
+  ],
+  "key": {
+    "P": "mallmotion:silver_aluminium_profile",
+    "D": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "mallmotion:bronze_aluminium_profile",
+    "count": 8
+  }
+}

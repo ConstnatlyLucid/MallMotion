@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "mallmotion:clear_door_glass",
+    "minecraft:snowball"
+  ],
+  "result": {
+    "id": "mallmotion:frosted_door_glass",
+    "count": 1
+  }
+}

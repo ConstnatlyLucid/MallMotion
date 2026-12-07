@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "PDP",
+    "PPP"
+  ],
+  "key": {
+    "P": "mallmotion:silver_aluminium_profile",
+    "D": "minecraft:black_dye"
+  },
+  "result": {
+    "id": "mallmotion:black_aluminium_profile",
+    "count": 8
+  }
+}

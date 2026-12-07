@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "mallmotion:clear_door_glass",
+    "minecraft:light_blue_dye"
+  ],
+  "result": {
+    "id": "mallmotion:light_blue_door_glass",
+    "count": 1
+  }
+}

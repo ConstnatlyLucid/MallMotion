@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "mallmotion"
+version = "1.0.0"
+displayName = "MallMotion"
+description = '''
+Realistic automatic sliding glass doors for malls, airports, hotels and hospitals:
+animated single, double and four-panel doors, proximity sensors and a wall control panel.
+'''
+
+[[dependencies.mallmotion]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mallmotion]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "BOTH"

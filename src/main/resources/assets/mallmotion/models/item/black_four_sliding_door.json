@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mallmotion:item/black_four_sliding_door"
+  }
+}

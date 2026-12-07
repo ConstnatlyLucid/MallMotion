@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mallmotion:item/silver_aluminium_profile"
+  }
+}

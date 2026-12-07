@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PSP",
+    "GGG",
+    "GGG"
+  ],
+  "key": {
+    "P": "mallmotion:black_aluminium_profile",
+    "S": "mallmotion:motion_sensor",
+    "G": "mallmotion:clear_door_glass"
+  },
+  "result": {
+    "id": "mallmotion:black_four_sliding_door",
+    "count": 1
+  }
+}
